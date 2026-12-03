@@ -99,7 +99,7 @@ class PlayerActivity : AppCompatActivity() {
 
     private fun setupPlayer(videoId: String) {
         lifecycle.addObserver(playerView)
-        val options = IFramePlayerOptions.Builder()
+        val options = IFramePlayerOptions.Builder(this)
             .controls(1)
             .ivLoadPolicy(3)
             .build()
