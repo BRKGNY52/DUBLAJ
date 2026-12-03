@@ -134,6 +134,9 @@ class MainActivity : AppCompatActivity() {
                 val found = withContext(Dispatchers.IO) { YouTubeRepo.search(query) }
                 results = found
                 list.adapter = VideoAdapter(this@MainActivity, found)
+                // Sonuç gelince arama alanı yukarı çıksın, liste ekranı doldursun
+                findViewById<View>(R.id.top_space).visibility =
+                    if (found.isEmpty()) View.VISIBLE else View.GONE
                 status.text = if (found.isEmpty()) getString(R.string.no_results) else ""
                 if (found.isNotEmpty()) list.requestFocus()
             } catch (e: Exception) {
