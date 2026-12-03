@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TurkceDublaj" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#C62828</item>
+        <item name="colorPrimaryDark">#8E0000</item>
+        <item name="colorAccent">#FF5252</item>
+    </style>
+
+    <style name="Theme.TurkceDublaj.Player" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorAccent">#FF5252</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

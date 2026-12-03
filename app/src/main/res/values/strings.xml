@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Türkçe Dublaj</string>
+    <string name="header">YouTube → Türkçe</string>
+    <string name="hint">YouTube linki veya arama</string>
+    <string name="go">Aç / Ara</string>
+    <string name="intro">Bir YouTube linki yapıştırın ya da aramak istediğinizi yazın. Telefonda YouTube uygulamasından \"Paylaş\" → \"Türkçe Dublaj\" ile de açabilirsiniz.</string>
+    <string name="searching">Aranıyor…</string>
+    <string name="no_results">Sonuç bulunamadı.</string>
+    <string name="search_error">Arama hatası: %1$s</string>
+
+    <string name="dub">Türkçe ses</string>
+    <string name="subs">Altyazı</string>
+    <string name="orig_volume">Orijinal ses</string>
+
+    <string name="loading_captions">Altyazı alınıyor…</string>
+    <string name="no_captions">Bu videoda altyazı (otomatik dahil) bulunamadı; çeviri yapılamıyor. Video orijinal sesiyle oynuyor.</string>
+    <string name="caption_error">Altyazı alınamadı: %1$s</string>
+    <string name="turkish_captions">Videonun kendi Türkçe altyazısı kullanılıyor.</string>
+    <string name="preparing_model">Çeviri modeli hazırlanıyor (ilk seferde ~30 MB iner)…</string>
+    <string name="translating">Çevriliyor (%1$s%2$s → tr): %3$d / %4$d</string>
+    <string name="auto">, otomatik</string>
+    <string name="ready">Hazır ✓  (%1$s → Türkçe)</string>
+    <string name="translate_error">Çeviri hatası: %1$s</string>
+    <string name="player_error">Oynatıcı hatası: %1$s (bazı videolar başka uygulamalarda oynatılmaya kapalıdır)</string>
+    <string name="tts_fail">Seslendirme motoru başlatılamadı. Ayarlar → Metin okuma çıkışı bölümünü kontrol edin.</string>
+    <string name="tts_no_turkish">Türkçe ses paketi yok. Google Konuşma Hizmetleri\'nden Türkçe sesi indirin.</string>
+</resources>
