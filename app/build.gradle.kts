@@ -32,10 +32,6 @@ android {
         jvmTarget = "17"
     }
 
-        kotlinOptions {
-        jvmTarget = "17"
-    }
-
     lint {
         checkReleaseBuilds = false
         abortOnError = false
@@ -69,6 +65,9 @@ dependencies {
     // YouTube arama + altyazı çekme
     implementation("com.github.TeamNewPipe:NewPipeExtractor:v0.26.5")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+    // Küçük resimler
+    implementation("io.coil-kt:coil:2.7.0")
 
     // Cihaz üstünde ücretsiz yapay zeka çevirisi (Google ML Kit)
     implementation("com.google.mlkit:translate:17.0.3")

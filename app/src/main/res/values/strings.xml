@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Türkçe Dublaj</string>
-    <string name="header">YouTube → Türkçe</string>
-    <string name="hint">YouTube linki veya arama</string>
-    <string name="go">Aç / Ara</string>
-    <string name="intro">Bir YouTube linki yapıştırın ya da aramak istediğinizi yazın. Telefonda YouTube uygulamasından \"Paylaş\" → \"Türkçe Dublaj\" ile de açabilirsiniz.</string>
+    <string name="hint">YouTube\'da ara veya link yapıştır</string>
+    <string name="go">Ara</string>
+    <string name="settings">Ayarlar</string>
+    <string name="intro">Aramak istediğinizi yazın ya da bir YouTube linki yapıştırın. Telefonda YouTube uygulamasından \"Paylaş\" → \"Türkçe Dublaj\" ile de açabilirsiniz.</string>
+    <string name="intro_key">Sesten çeviri (altyazısı olmayan videolar, erkek/kadın ses) için Ayarlar\'dan Gemini API anahtarınızı girin.</string>
     <string name="searching">Aranıyor…</string>
     <string name="no_results">Sonuç bulunamadı.</string>
     <string name="search_error">Arama hatası: %1$s</string>
@@ -13,16 +14,49 @@
     <string name="subs">Altyazı</string>
     <string name="orig_volume">Orijinal ses</string>
 
-    <string name="loading_captions">Altyazı alınıyor…</string>
-    <string name="no_captions">Bu videoda altyazı (otomatik dahil) bulunamadı; çeviri yapılamıyor. Video orijinal sesiyle oynuyor.</string>
-    <string name="caption_error">Altyazı alınamadı: %1$s</string>
+    <string name="loading_captions">Altyazı aranıyor…</string>
+    <string name="no_captions">Bu videoda altyazı yok. Sesten çeviri için Ayarlar\'da kaynak olarak \"Otomatik\" ya da \"Sesten\" seçin.</string>
+    <string name="need_key">Bu videoda altyazı yok. Sesten çeviri için Ayarlar\'a Gemini API anahtarını girin.</string>
     <string name="turkish_captions">Videonun kendi Türkçe altyazısı kullanılıyor.</string>
     <string name="preparing_model">Çeviri modeli hazırlanıyor (ilk seferde ~30 MB iner)…</string>
-    <string name="translating">Çevriliyor (%1$s%2$s → tr): %3$d / %4$d</string>
+    <string name="translating">Altyazıdan çevriliyor (%1$s%2$s → tr): %3$d / %4$d</string>
     <string name="auto">, otomatik</string>
-    <string name="ready">Hazır ✓  (%1$s → Türkçe)</string>
+    <string name="ready_captions">Hazır ✓ Altyazıdan (%1$s → Türkçe)</string>
     <string name="translate_error">Çeviri hatası: %1$s</string>
+
+    <string name="audio_first">Sesten çeviri başlıyor, ilk bölüm hazırlanıyor… (birkaç saniye)</string>
+    <string name="audio_working">Ses dinleniyor ve çevriliyor: %1$s – %2$s</string>
+    <string name="audio_ok">Sesten çeviri ✓ %1$s\'e kadar hazır (%2$d cümle)</string>
+    <string name="audio_error">Sesten çeviri hatası: %1$s</string>
+    <string name="ready_audio">Hazır ✓ Videonun tamamı sesten çevrildi</string>
+    <string name="tts_quota">Gemini ses kotası doldu; bir süre telefonun kendi sesi kullanılacak.</string>
+
+    <string name="tts_error">Gemini sesi alınamadı, telefonun sesi kullanılıyor: %1$s</string>
     <string name="player_error">Oynatıcı hatası: %1$s (bazı videolar başka uygulamalarda oynatılmaya kapalıdır)</string>
     <string name="tts_fail">Seslendirme motoru başlatılamadı. Ayarlar → Metin okuma çıkışı bölümünü kontrol edin.</string>
-    <string name="tts_no_turkish">Türkçe ses paketi yok. Google Konuşma Hizmetleri\'nden Türkçe sesi indirin.</string>
+    <string name="tts_no_turkish">Telefonda Türkçe ses paketi yok. Google Konuşma Hizmetleri\'nden Türkçe sesi indirin.</string>
+
+    <!-- Ayarlar -->
+    <string name="s_key">Gemini API anahtarı</string>
+    <string name="s_key_hint">Anahtarı buraya yapıştırın</string>
+    <string name="s_key_note">Anahtar sadece bu cihazda saklanır. aistudio.google.com adresinden alınır.</string>
+    <string name="s_source">Çeviri kaynağı</string>
+    <string name="src_auto">Otomatik: altyazı varsa altyazıdan (ücretsiz), yoksa sesten</string>
+    <string name="src_captions">Sadece altyazıdan (ücretsiz, anahtar gerekmez)</string>
+    <string name="src_audio">Her zaman sesten (Gemini; her dil, erkek/kadın ayrımı)</string>
+    <string name="s_engine">Türkçe seslendirme</string>
+    <string name="eng_gemini">Gemini sesleri (daha doğal; erişilemezse telefonun sesi)</string>
+    <string name="eng_device">Telefonun kendi Türkçe sesi (ücretsiz)</string>
+    <string name="s_device_voices">Telefon sesleri</string>
+    <string name="s_male">Erkek konuşmacı için:</string>
+    <string name="s_female">Kadın konuşmacı için:</string>
+    <string name="listen">Dinle</string>
+    <string name="voice_auto">Otomatik</string>
+    <string name="s_advanced">Gelişmiş (genelde değiştirmeyin)</string>
+    <string name="s_model">Çeviri modeli:</string>
+    <string name="s_tts_model">Seslendirme modeli:</string>
+    <string name="s_gemini_male">Gemini erkek sesi:</string>
+    <string name="s_gemini_female">Gemini kadın sesi:</string>
+    <string name="save">Kaydet</string>
+    <string name="saved">Kaydedildi</string>
 </resources>

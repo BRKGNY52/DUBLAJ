@@ -53,6 +53,16 @@ object YouTubeRepo {
         return null
     }
 
+    /** Yazarken YouTube arama önerileri */
+    fun suggestions(query: String): List<String> {
+        init()
+        return try {
+            ServiceList.YouTube.suggestionExtractor.suggestionList(query).take(8)
+        } catch (e: Exception) {
+            emptyList()
+        }
+    }
+
     fun search(query: String): List<VideoItem> {
         init()
         val ex = ServiceList.YouTube.getSearchExtractor(query)

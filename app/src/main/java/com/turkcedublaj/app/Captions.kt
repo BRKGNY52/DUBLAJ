@@ -5,7 +5,9 @@ data class Segment(
     val start: Double,
     val end: Double,
     val text: String,
-    var turkish: String? = null
+    @Volatile var turkish: String? = null,
+    /** "male", "female" veya "unknown" */
+    val gender: String = "unknown"
 )
 
 /**

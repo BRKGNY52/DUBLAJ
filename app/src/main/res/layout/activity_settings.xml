@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView style="@style/SettingsHeader" android:text="@string/s_key" />
+        <EditText
+            android:id="@+id/api_key"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/s_key_hint"
+            android:inputType="textPassword"
+            android:singleLine="true" />
+        <TextView style="@style/SettingsNote" android:text="@string/s_key_note" />
+
+        <TextView style="@style/SettingsHeader" android:text="@string/s_source" />
+        <RadioGroup
+            android:id="@+id/source_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/src_auto" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/src_auto" />
+            <RadioButton android:id="@+id/src_captions" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/src_captions" />
+            <RadioButton android:id="@+id/src_audio" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/src_audio" />
+        </RadioGroup>
+
+        <TextView style="@style/SettingsHeader" android:text="@string/s_engine" />
+        <RadioGroup
+            android:id="@+id/engine_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/eng_gemini" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/eng_gemini" />
+            <RadioButton android:id="@+id/eng_device" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/eng_device" />
+        </RadioGroup>
+
+        <TextView style="@style/SettingsHeader" android:text="@string/s_device_voices" />
+        <TextView style="@style/SettingsNote" android:text="@string/s_male" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Spinner android:id="@+id/device_male" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" />
+            <Button android:id="@+id/test_male" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/listen" />
+        </LinearLayout>
+        <TextView style="@style/SettingsNote" android:text="@string/s_female" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Spinner android:id="@+id/device_female" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" />
+            <Button android:id="@+id/test_female" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/listen" />
+        </LinearLayout>
+
+        <TextView style="@style/SettingsHeader" android:text="@string/s_advanced" />
+        <TextView style="@style/SettingsNote" android:text="@string/s_model" />
+        <EditText android:id="@+id/model" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" />
+        <TextView style="@style/SettingsNote" android:text="@string/s_tts_model" />
+        <EditText android:id="@+id/tts_model" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" />
+        <TextView style="@style/SettingsNote" android:text="@string/s_gemini_male" />
+        <EditText android:id="@+id/gemini_male" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" />
+        <TextView style="@style/SettingsNote" android:text="@string/s_gemini_female" />
+        <EditText android:id="@+id/gemini_female" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" />
+
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/save" />
+    </LinearLayout>
+</ScrollView>
